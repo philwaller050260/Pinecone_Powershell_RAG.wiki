@@ -2,6 +2,14 @@
 
 This project implements a **Retrieval-Augmented Generation (RAG)** pipeline entirely in **PowerShell**, integrating vector storage, local content persistence, and an interactive chat interface.
 
+## Technologies 
+- PowerShell
+- windows Forms
+- OpenAI Embeddings
+- OpenAI chat completion 
+- Pinecone Vector DB
+
+
 ## Features
 
 - **Vector Storage in Pinecone**
