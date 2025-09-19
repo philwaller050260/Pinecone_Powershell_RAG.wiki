@@ -4,10 +4,12 @@ This project implements a **Retrieval-Augmented Generation (RAG)** pipeline enti
 
 ## Technologies 
 - PowerShell
-- windows Forms
+- Windows Forms (WinForms) GUI using XAML
+- WPF framework
 - OpenAI Embeddings
 - OpenAI chat completion 
 - Pinecone Vector DB
+
 
 
 ## Features
