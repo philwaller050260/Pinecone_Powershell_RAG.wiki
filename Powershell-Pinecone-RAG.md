@@ -1,5 +1,8 @@
 # PowerShell Pinecone RAG Deployment with LiteDB and Windows Forms
 
+<img width="543" height="486" alt="image" src="https://github.com/user-attachments/assets/c7d180e6-eec7-4f02-a6aa-57fb3ca7fb6b" />
+
+
 This project implements a **Retrieval-Augmented Generation (RAG)** pipeline entirely in **PowerShell**, integrating vector storage, local content persistence, and an interactive chat interface.
 
 ## Technologies 
